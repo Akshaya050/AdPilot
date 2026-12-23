@@ -1,0 +1,269 @@
+
+.data-import-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding-bottom: 30px;
+}
+
+.import-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.import-heading h2 {
+  margin: 5px 0;
+  color: #202b40;
+  font-size: 25px;
+}
+
+.import-panel,
+.import-help-panel {
+  background: #fff;
+  border: 1px solid #edf0f5;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.import-section-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.import-section-title > svg {
+  color: #4778ee;
+}
+
+.import-section-title h3,
+.import-help-panel h3 {
+  margin: 0 0 5px;
+  color: #202b40;
+  font-size: 16px;
+}
+
+.import-section-title p,
+.import-help-panel p {
+  margin: 0;
+  color: #8992a5;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.import-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 22px;
+}
+
+.import-field label {
+  color: #39445a;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.import-field select {
+  width: 100%;
+  max-width: 520px;
+  padding: 12px;
+  border: 1px solid #dfe4ed;
+  border-radius: 7px;
+  background: white;
+  color: #39445a;
+  outline: none;
+}
+
+.csv-dropzone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 36px 20px;
+  border: 2px dashed #d7dfed;
+  border-radius: 10px;
+  background: #fafbfe;
+}
+
+.csv-dropzone > svg {
+  color: #4778ee;
+  margin-bottom: 12px;
+}
+
+.csv-dropzone h3 {
+  margin: 0 0 7px;
+  color: #202b40;
+  font-size: 16px;
+}
+
+.csv-dropzone p {
+  margin: 0 0 18px;
+  color: #8992a5;
+  font-size: 13px;
+}
+
+.csv-file-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 17px;
+  border-radius: 7px;
+  background: #edf3ff;
+  color: #3769d5;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.csv-dropzone input[type="file"] {
+  display: none;
+}
+
+.selected-file {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  padding: 10px 14px;
+  border: 1px solid #e3e9f2;
+  border-radius: 7px;
+  background: white;
+  color: #59657a;
+  font-size: 12px;
+}
+
+.selected-file svg {
+  color: #16a58a;
+}
+
+.required-columns {
+  margin-top: 22px;
+  padding: 15px;
+  border-radius: 8px;
+  background: #f7f9fc;
+}
+
+.required-columns strong {
+  color: #39445a;
+  font-size: 13px;
+}
+
+.required-columns p {
+  margin: 8px 0 0;
+  color: #758097;
+  font-size: 12px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.csv-preview {
+  margin-top: 25px;
+}
+
+.csv-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.csv-table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+.csv-table-wrap th {
+  padding: 12px;
+  background: #f7f9fc;
+  color: #758097;
+  text-align: left;
+}
+
+.csv-table-wrap td {
+  padding: 12px;
+  border-bottom: 1px solid #edf0f5;
+  color: #39445a;
+}
+
+.import-error,
+.import-success {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.import-error {
+  background: #fff2f1;
+  color: #c0392b;
+}
+
+.import-success {
+  background: #effaf5;
+  color: #167c55;
+}
+
+.import-success h3 {
+  margin: 0 0 9px;
+  font-size: 15px;
+}
+
+.import-success p {
+  margin: 4px 0;
+}
+
+.import-submit-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-top: 22px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 7px;
+  background: #4778ee;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.import-submit-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.import-help-panel ul {
+  padding-left: 20px;
+  color: #59657a;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.import-help-panel > p:last-child {
+  margin-top: 12px;
+}
+
+@media (max-width: 650px) {
+  .import-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .import-panel,
+  .import-help-panel {
+    padding: 16px;
+  }
+
+  .selected-file {
+    flex-wrap: wrap;
+    overflow-wrap: anywhere;
+  }
+}

@@ -1,0 +1,162 @@
+.settings-page {
+  padding: 30px 0;
+  max-width: 1000px;
+}
+
+.settings-intro {
+  margin-bottom: 24px;
+}
+
+.settings-eyebrow {
+  color: #4778ee;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  margin: 0 0 8px;
+}
+
+.settings-intro h2 {
+  color: #25334a;
+  font-size: 24px;
+  margin: 0;
+}
+
+.settings-intro > div > p:last-child {
+  color: #8791a3;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.settings-card {
+  background: white;
+  border: 1px solid #e9edf3;
+  border-radius: 12px;
+  padding: 23px;
+  margin-bottom: 17px;
+  box-shadow: 0 3px 12px rgba(27, 45, 78, 0.025);
+}
+
+.settings-card-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #4778ee;
+  margin-bottom: 22px;
+}
+
+.settings-card-heading h3 {
+  color: #29364b;
+  font-size: 14px;
+  margin: 0;
+}
+
+.settings-card-heading p {
+  color: #929bad;
+  font-size: 11px;
+  margin: 6px 0 0;
+}
+
+.settings-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.settings-form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #56647b;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.settings-form-grid input,
+.settings-form-grid select {
+  width: 100%;
+  min-height: 42px;
+  padding: 0 12px;
+  border: 1px solid #e2e7ef;
+  border-radius: 7px;
+  background: white;
+  color: #344158;
+  font: inherit;
+  font-size: 12px;
+  outline: none;
+}
+
+.settings-form-grid input:focus,
+.settings-form-grid select:focus {
+  border-color: #4778ee;
+  box-shadow: 0 0 0 3px rgba(71, 120, 238, 0.1);
+}
+
+.sidebar-width-control > div {
+  display: flex;
+  justify-content: space-between;
+  color: #56647b;
+  font-size: 12px;
+}
+
+.sidebar-width-control > div span {
+  color: #4778ee;
+  font-weight: 700;
+}
+
+.sidebar-width-control input {
+  width: 100%;
+  margin: 18px 0 8px;
+  accent-color: #4778ee;
+}
+
+.sidebar-width-control p {
+  color: #929bad;
+  font-size: 10px;
+  margin: 0;
+}
+
+.settings-save-row {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+  padding: 5px 0 25px;
+}
+
+.settings-save-row button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 17px;
+  border: 0;
+  border-radius: 8px;
+  background: #4778ee;
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.settings-save-row button:hover {
+  background: #3564d3;
+}
+
+.settings-saved {
+  color: #21845f;
+  font-size: 11px;
+}
+
+@media (max-width: 650px) {
+  .settings-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .settings-card {
+    padding: 17px;
+  }
+
+  .settings-save-row {
+    align-items: flex-end;
+    flex-direction: column;
+  }
+}
